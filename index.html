@@ -15,65 +15,69 @@
 <meta property="og:image" content="https://yzu980856-collab.github.io/PhotoDesk/media/whole.jpg">
 <meta property="og:image:width" content="1080"><meta property="og:image:height" content="637">
 <meta property="og:image:alt" content="四邊面板圍繞著海邊的柴犬桌布">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=2.0">
 </head>
-<body>
-<header class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="37" height="37" alt="">相片桌面 <span>PhotoDesk</span></a>
-<nav><a href="#features">功能</a><a href="#movie">宣傳影片</a><a href="#guide">使用說明</a><a href="#story">開發故事</a></nav><a class="pill" href="#download">下載 V5.6 <span>↓</span></a></header>
-<main id="top">
-<section class="wrap hero">
-<div><div class="eyebrow"><i></i> WINDOWS 桌面整理工具</div>
-<h1>把桌面，還給<br><em>你喜歡的照片。</em></h1>
-<p>常用的程式和資料夾，收在螢幕邊緣。<br>滑鼠靠近就出現，移開後自動收起。</p>
-<div class="actions"><a class="btn play" href="#movie" id="watch"><span class="triangle"></span>看 45 秒示範</a><a class="plain" href="#download">下載程式 ↓</a></div>
+<body id="top">
+<header><a class="logo" href="#top"><img src="mark.svg" alt="" width="36" height="36">PhotoDesk</a>
+<nav><a href="#explore">體驗</a><a href="#guide">使用說明</a><a href="#download" class="navget">下載 <span>↓</span></a></nav></header>
+<main>
+<section class="hero scene" aria-label="相片桌面">
+<img class="bg" fetchpriority="high" src="media/coast.jpg" alt="海邊草地上，一隻戴著紅領巾的柴犬笑著望向你">
+<div class="icons" aria-hidden="true"></div>
+<div class="heroText">
+<h1>把桌面，還給<br>你喜歡的照片。</h1>
+<p>相片桌面 <span>PhotoDesk</span></p>
+<div class="buttons"><button class="pill" id="watch"><i></i>觀看影片 <small>0:45</small></button><a class="pill ghost" href="#download">免費下載</a></div>
 </div>
-<div class="preview">
-<div id="desktop" data-mode="2">
-<img class="coast" src="media/coast.jpg" width="1536" height="1024" alt="一隻繫著橘色領巾的柴犬坐在海邊">
-<div id="mess" aria-hidden="true"></div>
-<img class="drawer left" src="media/side0.png" alt="左側工作捷徑"><img class="drawer right" src="media/moved.png" alt="右側常用程式">
+<a class="more" href="#explore" aria-label="向下探索"><svg width="26" height="36" viewBox="0 0 26 36" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="2" width="18" height="29" rx="9"/><path d="M13 8v6"/></svg><span>向下探索</span></a>
+</section>
+<section id="explore" aria-label="整理前後與四邊面板示範">
+<div class="scene stage">
+<img src="media/coast.jpg" class="bg" alt="海邊的柴犬，桌面圖示隨著捲動退到兩旁">
+<div class="icons" aria-hidden="true"></div>
+<div class="dogWords"><h2>原來，你的桌布<br>這麼好看。</h2><h2>需要時出現，<br>離開時隱去。</h2></div>
+<div class="panels">
+<img class="edge e0" src="media/side0.png" alt="左側的文件與工作"><img class="edge e1" src="media/side1.png" alt="右側的常用程式"><img class="edge e2" src="media/side2.png" alt="上方的影音與遊戲"><img class="edge e3" src="media/side3.png" alt="下方的資料夾">
 </div>
-<div class="tabs" role="group" aria-label="切換桌面示意"><button aria-pressed="false">整理前</button><button aria-pressed="false">收起圖示</button><button aria-pressed="true">叫出捷徑</button></div>
-</div></section>
-<section class="movie" id="movie"><div class="wrap film">
-<div><div class="eyebrow"><i></i> PHOTODESK　/　00:45</div>
-<h2>你的桌面，<br>也這麼亂嗎？</h2>
-<p>看看圖示收起來的那一刻。<br>還有那些終於不用再找的捷徑。</p>
-<div class="scenes"><button data-time="0"><b>00:00</b>找回被擋住的笑容<span>▶</span></button><button data-time="15"><b>00:15</b>把捷徑分到四邊<span>▶</span></button><button data-time="22.5"><b>00:22</b>拖曳、留白和翻頁<span>▶</span></button><button data-time="30"><b>00:30</b>寫報告時也能開信箱<span>▶</span></button></div>
+<div class="dots" aria-label="體驗面板"><button>左</button><button>右</button><button>上</button><button>下</button><button>收起</button></div>
 </div>
-<div class="player"><video id="clip" playsinline webkit-playsinline controls preload="none" poster="media/frame212.png" aria-label="相片桌面 45 秒宣傳影片，有配樂與畫面文字" width="1080" height="1920" src="media/PhotoDesk.mp4"></video>
-<a class="backup" href="media/PhotoDesk.mp4">無法播放？單獨開啟影片 ↗</a></div>
-</div></section>
-<section class="wrap features" id="features"><div class="eyebrow"><i></i> 用自己的方式整理</div><h2>每天都用的東西，<br class="mobile">放在順手的地方。</h2>
-<figure><img loading="lazy" src="media/whole.jpg" width="1080" height="637" alt="工作在左，常用程式在右，娛樂在上，資料夾在下"><figcaption>四邊展開示意　／　預設左右各三欄</figcaption></figure>
-<div class="columns">
-<article><strong>01</strong><h3>四邊，想開哪邊就開哪邊</h3><p>左邊一欄放文件，右邊兩欄放通訊軟體。也能把遊戲放上面，讓下面留給資料夾。</p></article>
-<article><strong>02</strong><h3>喜歡的位置，連空格都記得</h3><p>把旅行資料夾拖到右下角，中間想留白也可以。像手機一樣翻頁，替「平日」和「週末」各留一頁。</p></article>
-<article><strong>03</strong><h3>左邊是海，右邊是夕陽</h3><p>每側面板會從身後的桌布取色。換一張照片，面板也跟著換色。喜歡固定的顏色也能自己選。</p></article>
-</div></section>
-<section class="guide" id="guide"><div class="wrap split"><div><div class="eyebrow"><i></i> 第一次使用</div><h2>滑到右邊，<br>試著打開信箱。</h2>
-<ol><li>在 Windows 電腦的「文件」內新增資料夾，放入 PhotoDesk.exe，雙擊開啟。</li><li>桌面圖示會暫時隱藏，檔案都還在。滑鼠移到右側邊緣中段，稍停一下。</li><li>雙擊面板裡的捷徑就能開啟。要調整欄數或開啟上下兩邊，點面板上的齒輪。</li></ol>
-<a class="plain" href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk-v5.6-Guide.pdf">下載六頁圖解手冊 ↗</a></div>
-<figure><img loading="lazy" width="1050" height="1190" src="media/work.jpg" alt="撰寫旅遊提案時，右邊滑出可以開信箱的捷徑面板"><figcaption>一般程式視窗示意</figcaption></figure></div></section>
-<section class="wrap info" id="story"><div class="eyebrow"><i></i> 開發故事</div>
-<h2>從一張不想換掉的桌布開始。</h2>
+</section>
+<section class="scene styles" id="styles" aria-label="跟著桌布換色">
+<div class="wall active"><img loading="lazy" class="bg" src="media/dawn.jpg" alt=""><img loading="lazy" class="tint" src="media/mist.png" alt="面板跟著桌布配色"></div><div class="wall "><img loading="lazy" class="bg" src="media/peak.jpg" alt=""><img loading="lazy" class="tint" src="media/violet.png" alt="面板跟著桌布配色"></div><div class="wall "><img loading="lazy" class="bg" src="media/coast.jpg" alt=""><img loading="lazy" class="tint" src="media/moved.png" alt="面板跟著桌布配色"></div><div class="wall "><img loading="lazy" class="bg" src="media/city.jpg" alt=""><img loading="lazy" class="tint" src="media/blue.png" alt="面板跟著桌布配色"></div>
+<div class="palette"><h2>你的桌面，<br>你的風格。</h2><div class="choices"><button aria-pressed="true" aria-label="晨霧桌布"><img loading="lazy" src="media/dawn.jpg" alt=""></button><button aria-pressed="false" aria-label="晚霞桌布"><img loading="lazy" src="media/peak.jpg" alt=""></button><button aria-pressed="false" aria-label="海岸桌布"><img loading="lazy" src="media/coast.jpg" alt=""></button><button aria-pressed="false" aria-label="夜景桌布"><img loading="lazy" src="media/city.jpg" alt=""></button><button id="cycle" aria-label="暫停輪播">Ⅱ</button></div></div>
+</section>
+<section class="work"><h2>不打斷，正在做的事。</h2>
+<div class="computer"><div class="screen"><div class="paper"><div>海岸旅行計畫.docx <span>—　 □　 ×</span></div>
+<article><b>夏天，去海邊吧。</b><p>週末小旅行　 /　提案初稿</p><img loading="lazy" src="media/coast.jpg" alt="旅行提案中的海岸照片"></article></div>
+<img loading="lazy" src="media/moved.png" class="tool" alt="從視窗右側叫出信箱"><svg class="pointer" viewBox="0 0 40 54"><path d="M3 3L36 33L22 34L30 48L22 52L14 36L3 47Z" fill="white" stroke="#172630" stroke-width="3"/></svg>
+</div></div><button class="worktoggle">滑到右側，開啟捷徑 <span>→</span></button></section>
+<section class="scene download" id="download"><img loading="lazy" class="bg" src="media/peak.jpg" alt="暮色下的雪山與湖畔帳篷">
+<div><h2>讓每一次開機，<br>都值得期待。</h2>
+<p>PhotoDesk　 V5.6</p>
+<a class="pill" href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk.exe"><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor"><path d="M0 2L8 1V9H0ZM10 1L20 0V9H10ZM0 11H8V19L0 18ZM10 11H20V20L10 19Z"/></svg>立即免費下載</a>
+<p class="meta">Windows x64　·　324 KB　·　免安裝</p>
+<p class="caution">PhotoDesk.exe 未附數位簽章，<a href="#security">下載前請看安全說明</a></p>
+<button id="share">複製官網網址</button><span role="status" id="status"></span></div></section>
+<section id="guide"><h2>深入了解</h2>
+<details><summary>第一次使用</summary><ol><li>在 Windows 電腦的「文件」內新增資料夾，放入 PhotoDesk.exe，雙擊開啟。</li><li>桌面圖示會暫時隱藏，檔案都還在。滑鼠移到右側邊緣中段，稍停一下。</li><li>雙擊面板裡的捷徑就能開啟。要調整欄數或開啟上下兩邊，點面板上的齒輪。</li></ol><p><a href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk-v5.6-Guide.pdf">圖解使用手冊 ↓</a>　<a href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk-v5.6.pdf">產品介紹 PDF ↓</a></p></details>
+<details><summary>面板、分頁與個人化</summary><p>預設左右各三欄。點齒輪可自行開啟四邊、設定欄數與顯示範圍，也能選擇毛玻璃效果和圓角。在「編輯桌面」拖動捷徑，可以跨面板移動或保留空白。</p><p>在「操作方式」的「分頁與瀏覽」替分頁取名。用滑鼠滾輪翻頁，或切回上下捲動。想每次登入都使用，請在「系統設定」啟用登入自動啟動。</p></details>
+<details><summary>開發故事與測試</summary>
 <p>最初只想留下喜歡的照片，把擋住人物的捷徑收到左右兩邊。用了一陣子，才發現每個人記住位置的方式都不一樣。有人把常用程式排在上面，有人只想把一個資料夾留在最下面。</p>
 <p>所以我們讓面板記住分頁和格位，保留刻意留下的空白。為了讓滑鼠靠近關閉按鈕時不會意外叫出面板，四個角落也能各自設定。</p>
 <a href="https://github.com/yzu980856-collab/PhotoDesk#相片桌面怎麼開發的" class="plain">看開發與測試紀錄 ↗</a>
-<h2 id="faq">常見問題</h2>
+</details>
 <details><summary>怎麼回到原本的 Windows 桌面？</summary><p>在工作列時鐘旁的「相片桌面」圖示按右鍵，選「還原桌面並結束本次使用」。如果也要停用登入啟動，選「取消登入時自動啟用並還原」。</p></details>
 <details><summary>隱藏捷徑，檔案會被刪掉嗎？</summary><p>使用「從面板隱藏」會保留原檔。「移到資源回收筒」會移動真正的檔案。若要找回隱藏的捷徑，在通知區圖示按右鍵，選「管理全部捷徑…」。</p></details>
 <details><summary>設定、桌布和個人資料放在哪裡？</summary><p>程式在本機讀取桌布來配色，設定、捷徑排列與備份存放在程式所在的資料夾。分享時只需傳這個網址，請保留自己的設定和排列檔。網站由 GitHub Pages 提供，沒有加入廣告或第三方追蹤碼。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明 ↗</a></p></details>
-<details><summary>Windows 提示無法辨識應用程式，怎麼辦？</summary><p>V5.6 未附數位簽章，Windows 可能顯示警告。請先確認來源。若防毒軟體回報威脅或裝置政策禁止執行，請停止使用，保留警告內容，不要關閉防護。<a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation">了解 SmartScreen ↗</a></p></details>
-</section>
-<section class="download" id="download"><div class="wrap"><div class="eyebrow">PHOTODESK　/　V5.6</div><h2>桌布，是用來欣賞的。</h2>
-<p>Windows x64　·　324 KB　·　免安裝</p>
-<a class="btn" href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk.exe">下載 PhotoDesk.exe　↓</a>
-<p class="small">請在 Windows 電腦開啟。主程式未附數位簽章。</p>
-<button id="share">複製官網網址</button> <span role="status" id="status"></span>
+<details id="security"><summary>Windows 提示無法辨識應用程式，怎麼辦？</summary><p>V5.6 未附數位簽章，Windows 可能顯示警告。請先確認來源。若防毒軟體回報威脅或裝置政策禁止執行，請停止使用，保留警告內容，不要關閉防護。<a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation">了解 SmartScreen ↗</a></p></details>
+
 <details><summary>核對檔案 SHA-256</summary><code>776885c7caac85b7f1c8830b643d40bfc3d5eba8940d8b3ca776eb3b50aa669e</code></details>
-</div></section>
+</section>
 </main>
-<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="30" height="30" alt="">相片桌面</a><a href="https://github.com/yzu980856-collab/PhotoDesk/releases/download/v5.6/PhotoDesk-v5.6.pdf">產品介紹 PDF</a><a href="https://github.com/yzu980856-collab/PhotoDesk/releases/tag/v5.6">GitHub 發行頁 ↗</a></footer>
-<script src="app.js"></script>
+<footer><a class="logo" href="#top"><img src="mark.svg" width="30" height="30" alt="">PhotoDesk</a><button id="replay">看宣傳影片</button><a href="https://github.com/yzu980856-collab/PhotoDesk/releases/tag/v5.6">GitHub ↗</a></footer>
+<dialog aria-label="相片桌面宣傳影片"><video playsinline webkit-playsinline controls preload="none" id="clip" aria-label="45 秒相片桌面操作示範，搭配音樂"></video>
+<button id="close" aria-label="關閉影片">×</button>
+<div class="ending" hidden><h2>相片桌面</h2><a href="#download" class="pill">前往下載</a><button id="again">再看一次</button></div>
+<a class="fallback" hidden>直接開啟影片 ↗</a></dialog>
+<script src="app.js?v=2.0"></script>
 </body></html>

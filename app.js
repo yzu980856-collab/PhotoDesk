@@ -102,7 +102,11 @@ function play(){
 }
 for(const btn of all('#watch,#replay,#again'))btn.onclick=play
 $('#close').onclick=()=>dialog.close()
-dialog.addEventListener('close',()=>{video.pause();rotate()})
+const pauseVideo=()=>{if(!video.paused)video.pause()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseVideo()})
+window.addEventListener('pagehide',pauseVideo)
+video.addEventListener('play',()=>{if(!dialog.open||document.hidden)pauseVideo()})
+dialog.addEventListener('close',()=>{pauseVideo();rotate()})
 video.onended=()=>{end.hidden=false;$('#again').focus()}
 video.onerror=()=>{fallback.hidden=false}
 $('.ending a').onclick=()=>dialog.close()

@@ -40,6 +40,8 @@ small{font-size:13px;font-weight:500;opacity:.67}
 h2{font-size:clamp(37px,4.35vw,88px)}
 #explore{height:335vh;position:relative}
 .stage{position:sticky;top:0}
+.exit-demo{position:absolute;z-index:2;top:calc(76px + env(safe-area-inset-top));right:4%;display:flex;gap:8px;align-items:center;height:44px;padding:0 17px;border-radius:24px;border:1px solid #fff6;background:#09202ad9;backdrop-filter:blur(14px);color:white;font-size:15px;font-weight:600}
+.exit-demo span{font:23px/1 Arial}
 .stage .bg{object-position:50% 43%;transition:object-position .65s}
 .stage.manual .icons{opacity:0!important}
 @media(max-aspect-ratio:4/5){

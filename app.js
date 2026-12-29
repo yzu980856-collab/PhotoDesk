@@ -90,6 +90,11 @@ new IntersectionObserver(([e],observer)=>{if(e.isIntersecting){if(!reduced)panel
 trigger.onclick=()=>panel(!work.classList.contains('go'))
 $('.screen').onpointermove=e=>{if(e.offsetX>$('.screen').clientWidth*.95&&!work.classList.contains('go'))panel(true)}
 const dialog=$('dialog'),video=$('#clip'),end=$('.ending'),fallback=$('.fallback')
+addEventListener('keydown',e=>{
+ if(e.key!=='Escape'||e.defaultPrevented||dialog.open)return
+ const bounds=deck.getBoundingClientRect()
+ if(bounds.top<=1&&bounds.bottom>=innerHeight/2)$('.exit-demo').click()
+})
 function play(){
  if(!dialog.open)dialog.showModal()
  rotate()
